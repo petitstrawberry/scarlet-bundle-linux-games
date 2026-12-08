@@ -10,7 +10,10 @@ Every build exports `runtime/` and `sources/` together. The latter contains the
 exact OpenTTD and OpenGFX Git trees, the producer/bundle recipes, source locks,
 manifest and original OpenGFX binary archive. `source-files.sha256` checks all
 regular source files. Redistribute these corresponding sources alongside binary
-archives; this repository's workflows do not publish binary releases.
+archives. The build workflow's releases do: each one carries the runtime archive
+`openttd-aarch64-<version>.tar.zst` together with
+`openttd-sources-<version>.tar.zst`, both packed from the same producer output,
+and `SHA256SUMS` for the two.
 
 Shared Debian libraries are installed and owned by Debian. Their corresponding
 sources are collected by the Debian rootfs producer. SDL/Mesa/SGFX are supplied
