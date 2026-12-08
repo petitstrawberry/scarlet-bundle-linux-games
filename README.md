@@ -72,3 +72,10 @@ See `ATTRIBUTION.md` for source distribution.
 
 Add later games as catalog entries, `bundles/<game>`, recipes and runtime package
 lists. The catalog/dependency resolver accepts only explicitly selected games.
+
+## Nix
+
+`flake.nix` publishes the OpenTTD release for Scarlet images to compose:
+`packages.<system>.scarlet-aarch64` is the runtime that `bundles/openttd`
+installs, and `scarlet-aarch64-sources` its corresponding sources, both
+fetched by hash from the same release.
